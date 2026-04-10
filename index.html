@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Records AI Agent Demo</title>
+    <link rel="stylesheet" href="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/themes/df-messenger-default.css">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background-color: #f4f7f6; color: #333; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: #1a73e8; }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-top: 20px; border-radius: 8px; border: 2px solid #eee; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+        .tech-stack { margin-top: 20px; display: flex; gap: 10px; }
+        .badge { background: #e8f0fe; color: #1967d2; padding: 5px 12px; border-radius: 20px; font-size: 0.9em; font-weight: bold; }
+        
+        /* Floating Chatbot Customization */
+        df-messenger {
+            z-index: 999;
+            position: fixed;
+            bottom: 16px;
+            right: 16px;
+            --df-messenger-font-family: Google Sans;
+            --df-messenger-chat-background: #f3f6fc;
+            --df-messenger-message-user-background: #d3e3fd;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>G-Records Virtual Agent</h1>
+    <p>This project demonstrates a <strong>Dialogflow CX</strong> implementation for a record label. The agent handles merchandise sales, order tracking, and artist inquiries using state-machine logic.</p>
+    
+    <div class="tech-stack">
+        <span class="badge">Dialogflow CX</span>
+        <span class="badge">NLP</span>
+        <span class="badge">State-Based Flows</span>
+    </div>
+
+    <h3>Watch the Demo</h3>
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/WSMHb2x11Ik" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div style="margin-top: 30px;">
+        <h3>Try it Live</h3>
+        <p>Click the chat icon in the bottom right corner to interact with the agent directly!</p>
+    </div>
+</div>
+
+<script src="https://www.gstatic.com/dialogflow-console/fast/df-messenger/prod/v1/df-messenger.js"></script>
+<df-messenger
+  location="us-central1"
+  project-id="grecords-video-484111"
+  agent-id="a365e50a-70e7-4130-9410-35a3c7bdecd3"
+  language-code="en"
+  max-query-length="-1">
+  <df-messenger-chat-bubble chat-title="G-Records Support"></df-messenger-chat-bubble>
+</df-messenger>
+
+</body>
+</html>
